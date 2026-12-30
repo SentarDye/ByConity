@@ -1,0 +1,36 @@
+# ===== 构建与打包产物 =====
+/build/
+/out/
+/release/
+
+# ===== 本地构建工具与下载缓存（OpenJFX SDK、WiX 等）=====
+/.tools/
+
+# ===== 本地工作区数据 =====
+/docs/
+/.workbuddy/
+
+# ===== IDE / 编辑器 =====
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+*.swp
+*.swo
+
+# ===== 编译与运行产物 =====
+*.class
+*.jar
+*.log
+hs_err_pid*
+replay_pid*
+
+# ===== Python（图标生成脚本）=====
+__pycache__/
+*.py[cod]
+
+# ===== 系统文件 =====
+Thumbs.db
+Desktop.ini
+.DS_Store

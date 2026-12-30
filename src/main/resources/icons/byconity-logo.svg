@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1F47B8"/>
+      <stop offset="100%" stop-color="#2F7CF6"/>
+    </linearGradient>
+  </defs>
+  <!-- 圆角底板 -->
+  <rect x="5" y="5" width="246" height="246" rx="56" fill="url(#bg)"/>
+  <path d="M36 32 H220" stroke="#8CC7FF" stroke-opacity="0.22" stroke-width="8" stroke-linecap="round"/>
+  <!-- 字母 B（数据库双叠盘） -->
+  <path d="M77 61 V195" stroke="#FAFDFF" stroke-width="27" stroke-linecap="round"/>
+  <path d="M77 61 H129 C158 61 172 74 172 96 C172 117 158 129 129 129 H77"
+        fill="none" stroke="#FAFDFF" stroke-width="26" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M77 129 H133 C165 129 182 144 182 166 C182 188 165 202 133 202 H77"
+        fill="none" stroke="#FAFDFF" stroke-width="26" stroke-linejoin="round" stroke-linecap="round"/>
+  <!-- 查询光点 -->
+  <circle cx="200" cy="195" r="17" fill="#33EBE0"/>
+  <circle cx="196" cy="190" r="5" fill="#FFFFFF"/>
+  <!-- 查询光标 -->
+  <rect x="184" y="61" width="11" height="42" rx="5.5" fill="#FFAD3D"/>
+</svg>
